@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PARA MI AMOR❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080817;
+    color: purple;
+    font-family: 'Georgia', serif;
+    overflow-x: hidden;
+}
+
+/* ESTRELLAS */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#c9a7ff 1px, transparent 1px);
+    background-size: 90px 90px, 130px 130px;
+    background-position: 0 0, 40px 60px;
+    animation: stars 25s linear infinite;
+}
+
+@keyframes stars {
+    from { transform: translateY(0); }
+    to { transform: translateY(-100px); }
+}
+
+/* MENU */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo {
+    color: purple;
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+/* INICIO */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 85px);
+    color: #ff9dce;
+    margin-bottom: 20px;
+    text-shadow: 0 0 25px #ff55a8;
+}
+
+.hero p {
+    color: #d7cce5;
+    font-size: 19px;
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+/* PLANETA */
+
+.planet {
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    margin: 45px auto;
+    background:
+    radial-gradient(circle at 35% 30%,
+    #ffd5e9, #fa70ad 45%, #813c9c 85%);
+    box-shadow:
+    0 0 40px #ff5ca8,
+    0 0 100px #a34fff;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* SECCIONES */
+
+section {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 38px;
+    color: #ff9dce;
+    margin-bottom: 25px;
+}
+
+.description {
+    max-width: 700px;
+    margin: auto;
+    color: #cfc4df;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+/* FRASES */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.card {
+    padding: 35px 25px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,150,210,0.3);
+    border-radius: 18px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #a64c91;
+}
+
+.card h3 {
+    color: #ff9dce;
+    margin-bottom: 15px;
+}
+
+/* CARTA */
+
+.letter {
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 35px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid #ff9dce;
+    border-radius: 20px;
+}
+
+button {
+    background: #f66eaa;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: .3s;
+}
+
+button:hover {
+    background: #bd4dba;
+    transform: scale(1.05);
+}
+
+#message {
+    display: none;
+    margin-top: 25px;
+    line-height: 1.9;
+    color: #ffd3e9;
+    font-size: 18px;
+}
+
+/* FINAL */
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #ff9dce;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<header>
+    <div class="logo">UNIVERSO DE DOS</div>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#historia">Historia</a>
+        <a href="#frases">Frases</a>
+        <a href="#carta">Carta</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+
+    <h1>MI UNIVERSO ERES TÚ</h1>
+
+    <p>
+        Entre millones de estrellas, galaxias y planetas,
+        existe un lugar que siempre será especial:
+        aquel donde nuestros caminos se encontraron.
+    </p>
+
+    <div class="planet"></div>
+
+    <p>Un universo creado para dos. ❤️</p>
+
+</section>
+
+<section id="historia">
+
+    <h2>NUESTRA GALAXIA</h2>
+
+    <p class="description">
+        Dicen que el universo es infinito, que existen
+        millones de estrellas y mundos por descubrir.
+        Pero entre tanta inmensidad, estas tu eres tan unica 
+        y especial que solo quiero estar contigo 
+    </p>
+
+</section>
+
+<section id="frases">
+
+    <h2>PEQUEÑAS CONSTELACIONES</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>✨ Mi estrella</h3>
+            <p>Incluso en las noches más oscuras tu vas a ser ese briilo que ilumina mi dia</p>
+        </div>
+
+        <div class="card">
+            <h3>🌙 Mi luna</h3>
+            <p>Hay lugares que se sienten como hogar, y tu siempre seras mi hogar</p>
+        </div>
+
+        <div class="card">
+            <h3>❤️ mi universo</h3>
+            <p>De todas las casualidades del mundo, conocerte fue una de mis favoritas.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="carta">
+
+    <h2>UNA CARTA PARA TI</h2>
+
+    <p class="description">
+        Hay algo que quiero decirte...
+    </p>
+
+    <div class="letter">
+
+        <h3>💌 Un mensaje especial</h3>
+
+        <button onclick="mostrarMensaje()">
+            ABRIR MI CARTA ❤️
+        </button>
+
+        <div id="message">
+          desde el dia que te conci la verdad pense que te habia caido mal por la forma 
+          en la que me miraste despues paso el dia y ese dia en el que me empezaste a seguir la verdad pense miucho en lo que te queria decir para poder hablarte y seguir con la conversacion y pense tanto que dije le vpy a responder una destcada,depsues de que pasaran los dias me empezaste a gustar por que me has 
+          demostrado que eres una persona seria alguien decidida a pesar de la edad pero desde ese momento en que te vi nunca deje ni dejare de pensar en ti por que tu eres una persona muy especial para mi siempre te amare nunca olvides eso te amo mi majitooo 
+
+            <br><br>
+            Gracias por estar a mi lado. ❤️
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    HECHO CON AMOR, PARA MI PRINCESA. ❤️
+</footer>
+
+<script>
+function mostrarMensaje() {
+    const mensaje = document.getElementById("message");
+
+    if (mensaje.style.display === "block") {
+        mensaje.style.display = "none";
+    } else {
+        mensaje.style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
